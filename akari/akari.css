@@ -1,263 +1,470 @@
+
+/* =====================
+   全域設定
+===================== */
+
 * {
   box-sizing: border-box;
-  /* 設定寬高計算方式：
-     width / height 會包含 padding 和 border，
-     排版時比較不容易爆版 */
 }
 
-/* 整個頁面基礎設定 */
 body {
-   margin: 0;
-  /* 移除瀏覽器預設的外距 */
-   font-family: "Noto Serif TC", serif;
-  /* 設定字型：
-     先使用 Noto Serif TC（繁中字型），
-     如果沒有就使用系統內建 serif */
-   background: linear-gradient(#05070c, #0b1020);
-  /* 背景漸層：
-     上深下淺，營造夜色 / 月下氛圍 */
+  margin: 0;
+
+  font-family: "Noto Serif TC", serif;
+
+  background: linear-gradient(#05070c, #0b1020);
 
   color: #e8e8e8;
-  /* 全站預設文字顏色（偏亮，適合深色背景） */
 
   scroll-behavior: smooth;
-  /* 讓錨點跳轉（#id）時使用平滑滑動效果 */
 }
 
+
 /* =====================
-   導覽列（header.nav）
-   ===================== */
+   導覽列
+===================== */
+
 .nav {
   position: fixed;
-  /* 固定在畫面上方，滑動頁面時不會消失 */
 
   top: 0;
-  /* 貼齊畫面最上方 */
 
   width: 100%;
-  /* 導覽列寬度滿版 */
 
   background: rgba(5, 7, 12, 0.8);
-  /* 半透明深色背景，避免遮住內容又保有層次 */
 
   display: flex;
-  /* 使用 Flex 排版 */
 
   justify-content: space-between;
-  /* 左右兩側對齊（logo 在左，nav 在右） */
 
   padding: 12px 30px;
-  /* 上下 12px，左右 30px 的內距 */
 
   z-index: 100;
-  /* 提高層級，避免被其他元素蓋住 */
-  
-   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-   /* 邊線 */
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-/* 導覽列裡的連結 */
+
+/* 導覽列連結 */
+
 .nav a {
   color: #c9c9c9;
-  /* 預設連結顏色（偏灰白） */
 
   margin-left: 20px;
-  /* 每個連結之間留間距 */
 
   text-decoration: none;
-  /* 移除預設底線 */
 }
 
-
-/* 滑鼠移到導覽列連結時 */
 .nav a:hover {
   color: #e6c77a;
-  /* 變成淡金色，增加互動感 */
 }
 
-/* 左上角 logo 文字 */
+
+/* Logo */
+
 .logo {
   letter-spacing: 2px;
-  /* 拉開字距，讓標誌更有儀式感 */
 }
 
-/* =====================
-   首頁主視覺區塊
-   ===================== */
 
-/* 頁首 */
-header {
-  padding: 40px;
-  text-align: center;
-  background: #f5f5f5;
+/* =====================
+   頁面切換系統
+===================== */
+
+/* 預設隱藏所有頁面 */
+
+.page {
+  display: none;
 }
 
+/* 只有 active 頁面會顯示 */
+
+.page.active {
+  display: block;
+
+  animation: pageFadeIn 0.4s ease;
+}
+
+
+/* 頁面淡入動畫 */
+
+@keyframes pageFadeIn {
+
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
 /* =====================
-角色區塊 
- ===================== */
+   第一頁：角色介紹
+===================== */
+
 .character {
   max-width: 1000px;
+
   margin: 80px auto;
+
   padding: 40px;
-  display: flex;          /* ★ 關鍵 */
-  gap: 0px;              /* 左右欄間距 */
-  border-bottom: 1px solid #ddd; /* 線 */
+
+  display: flex;
+
+  gap: 0px;
+
+  border-bottom: 1px solid #ddd;
 }
 
+
 .character-left {
-  width: 400px;     /* 固定寬度，適合人物資料 */
-  flex-shrink: 0;   /* 不被壓縮 */
+  width: 400px;
+
+  flex-shrink: 0;
 }
+
+
 .character-right {
-  flex: 1;          /* 吃掉剩餘空間 */
+  flex: 1;
 }
+
+
 .divider1 {
   transform: translateX(-40px);
 }
 
-/* 圖片 */
+
+/* 角色圖片 */
+
 .character img {
   width: 200px;
+
   height: 200px;
+
   border-radius: 50%;
+
   object-fit: cover;
 }
 
-/*返回鍵區塊*/
-.move-down {
-  margin-top: 500px; /* 往下推 */
-  text-align: center;
-  border-bottom: 1px solid #ddd; /* 線 */
-  padding: 40px;
-}
 
-/* 外層：讓兩組並排 */
+/* =====================
+   城紋與審紋
+===================== */
+
 .emblem-row {
   display: flex;
+
   gap: 40px;
+
   align-items: flex-start;
 }
 
-/* 每一組：圖片在上、文字在下 */
+
 .emblem-item {
   display: flex;
+
   flex-direction: column;
-  align-items: center;   /* 文字置中在圖片下 */
+
+  align-items: center;
 }
 
-/* 圖片大小 */
+
+/* 紋章圖片 */
+
 .emblem-item img {
   width: 200px;
+
   height: auto;
 }
 
-/* 圖片下方文字 */
+
+/* 紋章文字 */
+
 .emblem-text {
   margin-top: 8px;
+
   font-size: 14px;
+
   opacity: 0.85;
 }
 
 
-/*=====================
-dstail區
-=======================*/
+/* =====================
+   第二頁：基本資料
+===================== */
 
 .character-detail {
   max-width: 1000px;
+
   margin: 80px auto;
+
   padding: 40px;
-  display: flex;          /* ★ 關鍵 */
-  gap: 0px;              /* 左右欄間距 */
-  border-bottom: 1px solid #ddd; /* 線 */
+
+  display: flex;
+
+  gap: 0px;
+
+  border-bottom: 1px solid #ddd;
 }
+
 
 .character-detail-left {
-  width: 600px;     /* 固定寬度，適合人物資料 */
-  flex-shrink: 0;   /* 不被壓縮 */
+  width: 600px;
+
+  flex-shrink: 0;
 }
+
 
 .character-detail-right {
-  flex: 1;          /* 吃掉剩餘空間 */
+  flex: 1;
 }
 
-/* 圖片 */
+
+/* 第二頁人物圖片 */
+
 .character-detail img {
   width: 500px;
+
   height: 500px;
+
   border-radius: 50%;
+
   object-fit: cover;
 }
 
-/* =============================
-文字調整
-================================*/
+
+/* =====================
+   文字樣式
+===================== */
+
 .character-left h1 {
-   color: #e6c77a;
-   margin-bottom: 0px;
-   font-size: 30px;}
-.character-left h2 {
-   color: #e6c77a;
-   font-size: 20px;
-   margin-top: 0px; 
+  color: #e6c77a;
+
+  margin-bottom: 0px;
+
+  font-size: 30px;
 }
+
+
+.character-left h2 {
+  color: #e6c77a;
+
+  font-size: 20px;
+
+  margin-top: 0px;
+}
+
 
 .subtitle {
   font-size: 16px;
-  }
+}
+
+
 .desc1 {
   font-weight: bold;
+
   color: #e6c77a;
+
   font-size: 22px;
-  }
+}
+
+
 .desc2 {
   font-size: 18px;
-  }
+}
+
+
 .desc2 .value {
-  color: #e96752;   
+  color: #e96752;
 }
+
+
 .desc2 .value2 {
-  color: #feaf7d;   
+  color: #feaf7d;
 }
+
+
 .desc3 {
   font-weight: bold;
-  color: #e6c77a;
-  font-size: 22px;
-  }
-.desc4 {
-  font-size: 18px;
-  }
 
-.btn {
-  color: #ffffff;   
+  color: #e6c77a;
+
+  font-size: 22px;
 }
 
+
+.desc4 {
+  font-size: 18px;
+}
+
+
+/* =====================
+   頁面切換按鈕
+===================== */
+
+.page-navigation {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 30px;
+
+  margin: 40px auto;
+
+  padding: 20px;
+}
+
+
+/* 按鈕 */
+
+.page-navigation button {
+  font-family: inherit;
+
+  font-size: 15px;
+
+  color: #e6c77a;
+
+  background: transparent;
+
+  border: 1px solid rgba(230, 199, 122, 0.5);
+
+  padding: 10px 25px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.page-navigation button:hover {
+  background: rgba(230, 199, 122, 0.12);
+
+  border-color: #e6c77a;
+}
+
+
+/* 返回首頁 */
+
+.btn {
+  color: #ffffff;
+
+  text-decoration: none;
+}
+
+.btn:hover {
+  color: #e6c77a;
+}
+
+
+/* =====================
+   Footer
+===================== */
+
+footer {
+  text-align: center;
+
+  padding: 20px;
+
+  font-size: 13px;
+
+  color: #999;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+
+/* =====================
+   手機版 RWD
+===================== */
+
 @media (max-width: 768px) {
+
+  /* 第一頁與第二頁 */
 
   .character,
   .character-detail {
     flex-direction: column;
+
     padding: 24px;
+
+    margin: 80px auto 40px;
   }
 
+
+  /* 左右欄 */
+
   .character-left,
-  .character-detail-left {
+  .character-right,
+  .character-detail-left,
+  .character-detail-right {
     width: 100%;
+
     text-align: center;
   }
+
+
+  /* 人物圖片 */
 
   .character img,
   .character-detail img {
     width: 200px;
+
     height: 200px;
   }
+
+
+  /* 分隔線 */
 
   .divider1 {
     display: none;
   }
 
+
+  /* 城紋與審紋 */
+
   .emblem-row {
     justify-content: center;
-  }
-}
 
+    flex-wrap: wrap;
+
+    gap: 20px;
+  }
+
+
+  .emblem-item img {
+    width: 160px;
+
+    height: auto;
+  }
+
+
+  /* 導覽列 */
+
+  .nav {
+    padding: 12px 15px;
+
+    align-items: center;
+  }
+
+
+  .nav a {
+    margin-left: 8px;
+
+    font-size: 12px;
+  }
+
+
+  /* 切換按鈕 */
+
+  .page-navigation {
+    gap: 20px;
+
+    flex-wrap: wrap;
+  }
+
+}
