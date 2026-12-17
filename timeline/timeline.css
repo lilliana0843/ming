@@ -565,16 +565,28 @@ footer {
   font-size: 13px;
 }
 
-/* 返回首頁 */
-
-.btn {
-  color: #ffffff;
-
-  text-decoration: none;
+/* 返回首頁區域 */
+.back-home {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px 80px;
 }
 
+/* 返回首頁按鈕 */
+.btn {
+  display: inline-block;
+  padding: 10px 30px;
+  color: #d6bd83;
+  text-decoration: none;
+  border: 1px solid #d6bd83;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+/* 滑鼠移上去 */
 .btn:hover {
-  color: #e6c77a;
+  background: #d6bd83;
+  color: #1a1a24;
 }
 
 /* ==================================================
