@@ -565,6 +565,17 @@ footer {
   font-size: 13px;
 }
 
+/* 返回首頁 */
+
+.btn {
+  color: #ffffff;
+
+  text-decoration: none;
+}
+
+.btn:hover {
+  color: #e6c77a;
+}
 
 /* ==================================================
    14. 手機版 RWD
@@ -716,3 +727,4 @@ footer {
   }
 
 }
+
