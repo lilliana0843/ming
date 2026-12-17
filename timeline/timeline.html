@@ -1,106 +1,487 @@
 
-<main>
+<!DOCTYPE html>
+<html lang="zh-Hant">
 
-  <!-- 頁面標題 -->
-  <header class="timeline-header">
-    <h1>歷史本紀</h1>
-    <p>CHRONICLE</p>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>歷史本紀｜觀月城</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="timeline.css">
+
+</head>
+
+<body>
+
+  <!-- =========================
+       01. 固定導覽列
+  ========================== -->
+
+  <header class="nav">
+
+    <div class="logo">觀月城</div>
+
+    <nav>
+      <a href="../world/world.html">世界觀</a>
+      <a href="timeline.html" class="current">歷史本紀</a>
+      <a href="../touken/touken.html">刀劍男士</a>
+      <a href="../akari/akari.html">審神者</a>
+    </nav>
+
   </header>
 
 
-  <!-- 時間線分類切換 -->
-  <nav class="timeline-tabs">
+  <main>
 
-    <button
-      class="tab active"
-      data-target="world"
+    <!-- =========================
+         02. 頁面標題
+    ========================== -->
+
+    <header class="timeline-header">
+
+      <p class="en-title">
+        CHRONICLE
+      </p>
+
+      <h1>歷史本紀</h1>
+
+      <p class="subtitle">
+        歲月流轉，萬事皆有其跡。
+      </p>
+
+      <div class="title-line"></div>
+
+    </header>
+
+
+    <!-- =========================
+         03. 時間線分類切換
+    ========================== -->
+
+    <nav class="timeline-tabs">
+
+      <button
+        class="tab active"
+        data-target="world"
+        type="button"
+      >
+        世界大世紀
+      </button>
+
+      <button
+        class="tab"
+        data-target="personal"
+        type="button"
+      >
+        人物編年史
+      </button>
+
+    </nav>
+
+
+    <!-- =================================================
+         04. 世界大世紀
+    ================================================== -->
+
+    <section
+      class="timeline-view active"
+      id="world"
     >
-      世界大世紀
-    </button>
 
-    <button
-      class="tab"
-      data-target="personal"
+      <h2>世界大世紀</h2>
+
+
+      <!-- 時代一：起源紀 -->
+
+      <div class="era">
+
+        <h3>起源紀</h3>
+
+
+        <!-- 事件 01 -->
+
+        <article class="event">
+
+          <p>紀元前・年代待定</p>
+
+          <h4>世界的起源</h4>
+
+          <p>
+            世界最初的歷史紀錄。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫世界起源的詳細設定。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+
+        <!-- 事件 02 -->
+
+        <article class="event">
+
+          <p>年代待定</p>
+
+          <h4>古代文明的誕生</h4>
+
+          <p>
+            第一批文明逐漸形成。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫古代文明的歷史。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+      </div>
+
+
+      <!-- 時代二：古世紀 -->
+
+      <div class="era">
+
+        <h3>古世紀</h3>
+
+
+        <!-- 事件 03 -->
+
+        <article class="event">
+
+          <p>年代待定</p>
+
+          <h4>重要歷史事件</h4>
+
+          <p>
+            世界歷史迎來新的變化。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫事件的詳細經過。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+      </div>
+
+
+      <!-- 時代三：現世紀 -->
+
+      <div class="era">
+
+        <h3>現世紀</h3>
+
+
+        <!-- 事件 04 -->
+
+        <article class="event">
+
+          <p>年代待定</p>
+
+          <h4>時之政府成立</h4>
+
+          <p>
+            時間管理制度逐漸建立。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫時之政府成立的背景。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         05. 人物編年史
+    ================================================== -->
+
+    <section
+      class="timeline-view"
+      id="personal"
     >
-      人物編年史
-    </button>
 
-  </nav>
+      <h2>早見明里</h2>
 
 
-  <!-- 世界大世紀 -->
-  <section class="timeline-view active" id="world">
+      <!-- 時期一：出生與幼年 -->
 
-    <h2>世界大世紀</h2>
+      <div class="era">
 
-    <!-- 時代一 -->
-    <div class="era">
-      <h3>起源紀</h3>
-
-      <article class="event">
-        <p>紀元前／年代待定</p>
-        <h4>世界的起源</h4>
-        <p>事件簡介。</p>
-      </article>
-
-    </div>
-
-    <!-- 時代二 -->
-    <div class="era">
-      <h3>古世紀</h3>
-
-      <article class="event">
-        <p>年代待定</p>
-        <h4>重要歷史事件</h4>
-        <p>事件簡介。</p>
-      </article>
-
-    </div>
-
-  </section>
+        <h3>出生與幼年</h3>
 
 
-  <!-- 人物編年史 -->
-  <section class="timeline-view" id="personal">
+        <!-- 事件 01 -->
 
-    <h2>早見明里</h2>
+        <article class="event">
 
-    <!-- 出生 -->
-    <div class="era">
-      <h3>出生與幼年</h3>
+          <p>出生</p>
 
-      <article class="event">
-        <p>出生</p>
-        <h4>雙生之始</h4>
-        <p>出生與家庭相關紀錄。</p>
-      </article>
+          <h4>雙生之始</h4>
 
-    </div>
+          <p>
+            明里與雙胞胎姊妹出生。
+          </p>
 
-    <!-- 成長 -->
-    <div class="era">
-      <h3>成長時期</h3>
+          <details>
 
-      <article class="event">
-        <p>幼年</p>
-        <h4>神社生活</h4>
-        <p>與祖父母共同生活的經歷。</p>
-      </article>
+            <summary>閱讀詳細紀錄</summary>
 
-    </div>
+            <div class="event-content">
 
-    <!-- 審神者時期 -->
-    <div class="era">
-      <h3>審神者時期</h3>
+              <p>
+                在這裡填寫出生時的家庭背景、
+                雙胞胎姊妹分離的相關經過。
+              </p>
 
-      <article class="event">
-        <p>18歲</p>
-        <h4>成為審神者</h4>
-        <p>觀月城的歷史由此展開。</p>
-      </article>
+            </div>
 
-    </div>
+          </details>
 
-  </section>
+        </article>
 
-</main>
+
+        <!-- 事件 02 -->
+
+        <article class="event">
+
+          <p>幼年</p>
+
+          <h4>神社生活</h4>
+
+          <p>
+            與祖父母一同生活。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫明里幼年時期的生活。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+      </div>
+
+
+      <!-- 時期二：成長 -->
+
+      <div class="era">
+
+        <h3>成長時期</h3>
+
+
+        <!-- 事件 03 -->
+
+        <article class="event">
+
+          <p>學生時期</p>
+
+          <h4>普通人的日常</h4>
+
+          <p>
+            在一般環境中成長與求學。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫求學、家庭與成長經歷。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+      </div>
+
+
+      <!-- 時期三：審神者時期 -->
+
+      <div class="era">
+
+        <h3>審神者時期</h3>
+
+
+        <!-- 事件 04 -->
+
+        <article class="event">
+
+          <p>18歲</p>
+
+          <h4>成為審神者</h4>
+
+          <p>
+            明里正式成為審神者。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫明里成為審神者的經過。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+
+        <!-- 事件 05 -->
+
+        <article class="event">
+
+          <p>審神者初期</p>
+
+          <h4>觀月城建立</h4>
+
+          <p>
+            屬於觀月城的歷史正式展開。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫本丸建立與初始刀相關紀錄。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+      </div>
+
+
+      <!-- 時期四：現在 -->
+
+      <div class="era">
+
+        <h3>現在</h3>
+
+
+        <!-- 事件 06 -->
+
+        <article class="event">
+
+          <p>現今</p>
+
+          <h4>現世與本丸</h4>
+
+          <p>
+            明里持續著大學與本丸的雙重生活。
+          </p>
+
+          <details>
+
+            <summary>閱讀詳細紀錄</summary>
+
+            <div class="event-content">
+
+              <p>
+                在這裡填寫明里目前的生活與經歷。
+              </p>
+
+            </div>
+
+          </details>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       06. 頁尾
+  ========================== -->
+
+  <footer>
+
+    <p>© 觀月城</p>
+
+  </footer>
+
+
+  <!-- =========================
+       07. JavaScript
+  ========================== -->
+
+  <script src="timeline.js"></script>
+
+</body>
+</html>
