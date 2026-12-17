@@ -1,0 +1,50 @@
+
+/* 時間線分類按鈕 */
+
+.timeline-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px auto;
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid transparent;
+
+  color: #aaa;
+  font-family: inherit;
+  font-size: 16px;
+
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.tab:hover,
+.tab.active {
+  color: #e6c77a;
+  border-bottom-color: #c6a45c;
+}
+
+
+/* 時間線顯示控制 */
+
+.timeline-view {
+  display: none;
+}
+
+.timeline-view.active {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
