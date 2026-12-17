@@ -1,30 +1,106 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>早見明里｜觀月城</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-<section class="character">
-  <img src="images/akari.jpg" alt="早見明里">
-  <h1>早見 明里</h1>
-  <p class="subtitle">觀月城的審神者</p>
+<main>
 
-  <p class="desc">
-    並非出身世家，也未曾被期待成為英雄。  
-    她只是站在月下，選擇觀看。
-  </p>
+  <!-- 頁面標題 -->
+  <header class="timeline-header">
+    <h1>歷史本紀</h1>
+    <p>CHRONICLE</p>
+  </header>
 
-  <p class="desc">
-    初始刀：加州清光<br>
-    近侍：獅子王
-  </p>
 
-  <a href="index.html" class="btn">返回觀月城</a>
-</section>
+  <!-- 時間線分類切換 -->
+  <nav class="timeline-tabs">
 
-</body>
-</html>
+    <button
+      class="tab active"
+      data-target="world"
+    >
+      世界大世紀
+    </button>
+
+    <button
+      class="tab"
+      data-target="personal"
+    >
+      人物編年史
+    </button>
+
+  </nav>
+
+
+  <!-- 世界大世紀 -->
+  <section class="timeline-view active" id="world">
+
+    <h2>世界大世紀</h2>
+
+    <!-- 時代一 -->
+    <div class="era">
+      <h3>起源紀</h3>
+
+      <article class="event">
+        <p>紀元前／年代待定</p>
+        <h4>世界的起源</h4>
+        <p>事件簡介。</p>
+      </article>
+
+    </div>
+
+    <!-- 時代二 -->
+    <div class="era">
+      <h3>古世紀</h3>
+
+      <article class="event">
+        <p>年代待定</p>
+        <h4>重要歷史事件</h4>
+        <p>事件簡介。</p>
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- 人物編年史 -->
+  <section class="timeline-view" id="personal">
+
+    <h2>早見明里</h2>
+
+    <!-- 出生 -->
+    <div class="era">
+      <h3>出生與幼年</h3>
+
+      <article class="event">
+        <p>出生</p>
+        <h4>雙生之始</h4>
+        <p>出生與家庭相關紀錄。</p>
+      </article>
+
+    </div>
+
+    <!-- 成長 -->
+    <div class="era">
+      <h3>成長時期</h3>
+
+      <article class="event">
+        <p>幼年</p>
+        <h4>神社生活</h4>
+        <p>與祖父母共同生活的經歷。</p>
+      </article>
+
+    </div>
+
+    <!-- 審神者時期 -->
+    <div class="era">
+      <h3>審神者時期</h3>
+
+      <article class="event">
+        <p>18歲</p>
+        <h4>成為審神者</h4>
+        <p>觀月城的歷史由此展開。</p>
+      </article>
+
+    </div>
+
+  </section>
+
+</main>
