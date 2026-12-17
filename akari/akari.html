@@ -1,108 +1,229 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>早見明里｜觀月城</title>
+
   <link rel="stylesheet" href="akari.css">
 </head>
+
 <body>
-  
-    <header class="nav">
-  <!-- 網站頁首區域，class="nav" 供 CSS 設計導覽列樣式 -->
 
-  <div class="logo">觀月城</div>
-  <!-- 網站標誌或名稱，目前是純文字 -->
+  <!-- =====================
+       固定導覽列
+  ====================== -->
+  <header class="nav">
 
-  <nav>
-    <!-- 導覽列語意標籤 -->  
+    <div class="logo">觀月城</div>
 
+    <nav>
+      <a href="../world/world.html">世界觀</a>
+      <a href="../timeline/timeline.html">歷史本紀</a>
+      <a href="../touken/touken.html">刀劍男士</a>
+    </nav>
 
-    <!-- 點擊後會滑動到 id="akari" 的區塊 -->
-    <a href="../world/world.html">世界觀</a>
-    <a href="../timeline/timeline.html">歷史本紀</a>
-    <a href="../touken/touken.html">刀劍男士</a>
-      <!-- 點擊後會滑動到 id="swords" 的區塊 -->
-  </nav>
   </header>
 
-<main>
-  
-<section class="character">
-  <div class="character-left">
-  <img src="https://images.plurk.com/7csLHVQtnLuE0JHf6rTMJB.jpg" alt="早見明里">
-  <h1>早見 明里</h1>
-  <h2>はやみ 　あかり</h2>
-  <p class="subtitle">觀月城迎來了年輕的城主。</p>
-  <p class="subtitle">她並非出身世家，也未曾被期待。</p>
-  <p class="subtitle">她只是站在月下，選擇觀看。</p>
- </div>
-  <hr class="divider1">
-   <div class="character-right">
-  
- <p class="desc3">
-    本丸資訊
-</p>
-     
-<p class="desc4">
-    審神者代號：觀月<br>
-    本丸：觀月城<br>
-    代表物：金盞花、眼睛<br>
-    初始刀：加州清光<br>
-    近侍：獅子王<br>
- </p>
-     
-<div class="emblem-row"><!--圖片並排-->
-  <div class="emblem-item">
-    <img src="https://images.plurk.com/5qJytiqcU5lWPmB5IGOIOP.png" alt="城紋">
-    <p class="emblem-text">映月水中，孤城不動<BR>
-      觀月城的城紋，數百年來未曾變動
-    </p>
-  </div>
-  <div class="emblem-item"> 
-  <img src="https://images.plurk.com/pSJXr6BgMTFVs7a9P344A.png" alt="審紋">
-  <p class="emblem-text">「從你的眼中，看到了甚麼呢......？」<BR>
-代表審神者的紋章，見章如見審神者。
-    </p>
-</div>
-  
-</div>
-     
-     </div>
-</section>
-  
-  <section class="character-detail">
-  <div class="character-detail-left">
-  <img src="https://images.plurk.com/5f5yNY2xxAlWiJDfhlz0L4.png" alt="早見明里">
-  <p class="subtitle">繪＠二十</p>
-  
- </div>
-   <div class="character-detail-right">
-  <p class="desc1">
-    基本資訊 
-  </p>
- 
-  <p class="desc2">
-    性別：女<br>
-    身高：153cm<br>
-    髮色：<span class="value">偏橘的紅色 #e96752</span><br>
-    瞳色：<span class="value2">橘色 #feaf7d</span>
-  </p>      <!--部分文字改色 -->
-  
 
-     </div>
-</section>
-  
- <p class="move-down">   
-  <a href="../index.html" class="btn">返回首頁</a>
-  </p> 
-  
-</main>  
-<footer>
-  <p>© 觀月城</p>
-</footer>
-  
-  
-  
+  <main>
+
+    <!-- =====================
+         第一頁：角色介紹
+    ====================== -->
+
+    <div class="page active" id="page1">
+
+      <section class="character">
+
+        <div class="character-left">
+
+          <img
+            src="https://images.plurk.com/7csLHVQtnLuE0JHf6rTMJB.jpg"
+            alt="早見明里"
+          >
+
+          <h1>早見 明里</h1>
+
+          <h2>はやみ 　あかり</h2>
+
+          <p class="subtitle">觀月城迎來了年輕的城主。</p>
+          <p class="subtitle">她並非出身世家，也未曾被期待。</p>
+          <p class="subtitle">她只是站在月下，選擇觀看。</p>
+
+        </div>
+
+
+        <hr class="divider1">
+
+
+        <div class="character-right">
+
+          <p class="desc3">
+            本丸資訊
+          </p>
+
+          <p class="desc4">
+            審神者代號：觀月<br>
+            本丸：觀月城<br>
+            代表物：金盞花、眼睛<br>
+            初始刀：加州清光<br>
+            近侍：獅子王
+          </p>
+
+
+          <!-- 城紋與審紋 -->
+
+          <div class="emblem-row">
+
+            <div class="emblem-item">
+
+              <img
+                src="https://images.plurk.com/5qJytiqcU5lWPmB5IGOIOP.png"
+                alt="城紋"
+              >
+
+              <p class="emblem-text">
+                映月水中，孤城不動<br>
+                觀月城的城紋，數百年來未曾變動
+              </p>
+
+            </div>
+
+
+            <div class="emblem-item">
+
+              <img
+                src="https://images.plurk.com/pSJXr6BgMTFVs7a9P344A.png"
+                alt="審紋"
+              >
+
+              <p class="emblem-text">
+                「從你的眼中，看到了甚麼呢......？」<br>
+                代表審神者的紋章，見章如見審神者。
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- 下一頁按鈕 -->
+
+      <div class="page-navigation">
+
+        <button onclick="showPage('page2')">
+          下一頁 →
+        </button>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- =====================
+         第二頁：基本資料
+    ====================== -->
+
+    <div class="page" id="page2">
+
+      <section class="character-detail">
+
+        <div class="character-detail-left">
+
+          <img
+            src="https://images.plurk.com/5f5yNY2xxAlWiJDfhlz0L4.png"
+            alt="早見明里"
+          >
+
+          <p class="subtitle">繪＠二十</p>
+
+        </div>
+
+
+        <div class="character-detail-right">
+
+          <p class="desc1">
+            基本資訊
+          </p>
+
+          <p class="desc2">
+            性別：女<br>
+            身高：153cm<br>
+            髮色：<span class="value">偏橘的紅色 #e96752</span><br>
+            瞳色：<span class="value2">橘色 #feaf7d</span>
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- 頁面切換按鈕 -->
+
+      <div class="page-navigation">
+
+        <button onclick="showPage('page1')">
+          ← 上一頁
+        </button>
+
+        <a href="../index.html" class="btn">
+          返回首頁
+        </a>
+
+      </div>
+
+
+      <footer>
+        <p>© 觀月城</p>
+      </footer>
+
+    </div>
+
+  </main>
+
+
+
+  <!-- =====================
+       JavaScript：頁面切換
+  ====================== -->
+
+  <script>
+
+    function showPage(pageId) {
+
+      // 取得所有頁面
+      const pages = document.querySelectorAll(".page");
+
+      // 將所有頁面隱藏
+      pages.forEach(page => {
+        page.classList.remove("active");
+      });
+
+      // 顯示指定的頁面
+      const targetPage = document.getElementById(pageId);
+
+      if (targetPage) {
+        targetPage.classList.add("active");
+      }
+
+      // 切換後回到頁面頂端
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    }
+
+  </script>
+
 </body>
 </html>
