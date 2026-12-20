@@ -1,30 +1,142 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>早見明里｜觀月城</title>
-  <link rel="stylesheet" href="style.css">
+
+  <title>人物關係檔案</title>
+
+  <link rel="stylesheet" href="touken.css">
 </head>
+
 <body>
 
-<section class="character">
-  <img src="images/akari.jpg" alt="早見明里">
-  <h1>早見 明里</h1>
-  <p class="subtitle">觀月城的審神者</p>
+  <!-- ==============================
+       頂部導覽列
+  ============================== -->
 
-  <p class="desc">
-    並非出身世家，也未曾被期待成為英雄。  
-    她只是站在月下，選擇觀看。
-  </p>
+  <nav class="top-nav">
 
-  <p class="desc">
-    初始刀：加州清光<br>
-    近侍：獅子王
-  </p>
+    <a href="../index.html">首頁</a>
 
-  <a href="index.html" class="btn">返回觀月城</a>
-</section>
+    <a href="../world/world.html">世界觀</a>
+
+    <a href="../timeline/timeline.html">歷史時間線</a>
+
+    <a href="touken.html" class="current">
+      人物關係
+    </a>
+
+  </nav>
+
+
+  <!-- ==============================
+       頁面主要內容
+  ============================== -->
+
+  <main class="page-container">
+
+    <!-- 頁面標題 -->
+
+    <header class="page-header">
+
+      <p class="page-subtitle">
+        CHARACTER ARCHIVE
+      </p>
+
+      <h1>人物關係檔案</h1>
+
+      <p class="page-description">
+        記錄審神者與刀劍男士之間的相處、印象與關係變化。
+      </p>
+
+    </header>
+
+
+    <!-- ==============================
+         人物名錄
+    ============================== -->
+
+    <section class="character-section">
+
+      <div class="section-heading">
+
+        <h2>人物名錄</h2>
+
+        <span>CHARACTER LIST</span>
+
+      </div>
+
+      <!-- JS 自動產生人物卡片 -->
+
+      <div id="character-list" class="character-list"></div>
+
+    </section>
+
+
+    <!-- ==============================
+         人物詳細資料
+    ============================== -->
+
+    <section
+      id="detail-section"
+      class="detail-section"
+    >
+
+      <div id="detail-container"></div>
+
+    </section>
+
+
+    <!-- 返回首頁 -->
+
+    <div class="back-area">
+
+      <a href="../index.html" class="back-btn">
+        返回首頁
+      </a>
+
+    </div>
+
+  </main>
+
+
+  <!-- ==============================
+       Lightbox 大圖視窗
+  ============================== -->
+
+  <div
+    id="lightbox"
+    class="lightbox"
+    aria-hidden="true"
+  >
+
+    <!-- 關閉按鈕 -->
+
+    <button
+      class="lightbox-close"
+      onclick="closeLightbox()"
+      aria-label="關閉圖片"
+    >
+      ×
+    </button>
+
+    <!-- 放大的圖片 -->
+
+    <img
+      id="lightbox-image"
+      src=""
+      alt="人物原圖"
+    >
+
+  </div>
+
+
+  <!-- JS -->
+
+  <script src="touken.js"></script>
 
 </body>
 </html>
