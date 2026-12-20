@@ -1,270 +1,1013 @@
-/* 套用到所有元素（* 代表全部） */
+
+/* ========================================
+   觀月城｜世界觀檔案室
+   WORLD ARCHIVE
+======================================== */
+
+
+/* ========================================
+   01. 全域設定
+======================================== */
+
 * {
   box-sizing: border-box;
-  /* 設定寬高計算方式：
-     width / height 會包含 padding 和 border，
-     排版時比較不容易爆版 */
-}
-
-
-/* 整個頁面基礎設定 */
-body {
-  margin: 0;
-  /* 移除瀏覽器預設的外距 */
-
-  font-family: "Noto Serif TC", serif;
-  /* 設定字型：
-     先使用 Noto Serif TC（繁中字型），
-     如果沒有就使用系統內建 serif */
-
-  background: linear-gradient(#05070c, #0b1020);
-  /* 背景漸層：
-     上深下淺，營造夜色 / 月下氛圍 */
-
-  color: #e8e8e8;
-  /* 全站預設文字顏色（偏亮，適合深色背景） */
-
-  scroll-behavior: smooth;
-  /* 讓錨點跳轉（#id）時使用平滑滑動效果 */
-}
-
-
-/* =====================
-   導覽列（header.nav）
-   ===================== */
-.nav {
-  position: fixed;
-  /* 固定在畫面上方，滑動頁面時不會消失 */
-
-  top: 0;
-  /* 貼齊畫面最上方 */
-
-  width: 100%;
-  /* 導覽列寬度滿版 */
-
-  background: rgba(5, 7, 12, 0.8);
-  /* 半透明深色背景，避免遮住內容又保有層次 */
-
-  display: flex;
-  /* 使用 Flex 排版 */
-
-  justify-content: space-between;
-  /* 左右兩側對齊（logo 在左，nav 在右） */
-
-  padding: 12px 30px;
-  /* 上下 12px，左右 30px 的內距 */
-
-  z-index: 100;
-  /* 提高層級，避免被其他元素蓋住 */
-}
-
-
-/* 導覽列裡的連結 */
-.nav a {
-  color: #c9c9c9;
-  /* 預設連結顏色（偏灰白） */
-
-  margin-left: 20px;
-  /* 每個連結之間留間距 */
-
-  text-decoration: none;
-  /* 移除預設底線 */
-}
-
-
-/* 滑鼠移到導覽列連結時 */
-.nav a:hover {
-  color: #e6c77a;
-  /* 變成淡金色，增加互動感 */
-}
-
-
-/* 左上角 logo 文字 */
-.logo {
-  letter-spacing: 2px;
-  /* 拉開字距，讓標誌更有儀式感 */
-}
-
-
-/* =====================
-   首頁主視覺區塊
-   ===================== */
-.hero {
-  height: 100vh;
-  /* 高度等於整個螢幕高度 */
-
-  display: flex;
-  /* 使用 Flex 排版 */
-
-  flex-direction: column;
-  /* 垂直排列（標題在上，文字在下） */
-
-  justify-content: center;
-  /* 垂直置中 */
-
-  text-align: center;
-  /* 文字水平置中 */
-}
-
-
-/* 主標題（觀月城） */
-.hero h1 {
-  font-size: 48px;
-  /* 字體大小 */
-
-  letter-spacing: 8px;
-  /* 大字距，營造莊重感 */
-}
-
-
-/* 副標語 */
-.hero p {
-  color: #aaa;
-  /* 顏色比主標題淡 */
-
-  margin-top: 10px;
-  /* 與標題保持距離 */
-}
-
-
-/* =====================
-   角色區塊通用設定
-   ===================== */
-.character{
-  padding: 120px 20px;
-  /* 上下空間大，營造「段落感」 */
-
-  text-align: center;
-  /* 角色資訊置中 */
-}
-
-
-/* 深色變化版角色區塊 */
-.character.dark {
-  background: rgba(255,255,255,0.03);
-  /* 非純黑，增加層次但不搶畫面 */
-}
-
-
-/* 角色圖片 */
-.character img {
-  width: 350px;
-  /* 固定寬度 */
-
-  border-radius: 50%;
-  /* 圓形頭像 */
-
-  box-shadow: 0 0 40px rgba(255,255,255,0.30);
-  /* 柔和光暈，像被月光照亮 */
-}
-
-/* 早見明里 */
-.hero h2 {
-font-size: 30px;
-}
-
-/* 角色副標題 */
-.subtitle {
-  color: #e6c77a;
-  /* 金色文字，作為身份標示 */
-  font-size: 25px;
-  letter-spacing: 1px;
-  /* 微調字距 */
-}
-
-
-/* 角色描述文字 */
-.desc {
-  font-size: 20px;
-  max-width: 800px;
-  /* 限制文字寬度，避免一行太長 */
-
-  margin: 20px auto;
-  /* 上下 20px，左右自動置中 */
-
-  line-height: 1.8;
-  /* 行距拉開，閱讀更舒服 */
-}
-
- /* 調整此城的刀，皆被允許沉默。*/
-.character.dark .desc {
-  font-size: 20px;
-  letter-spacing: 1px;
-  opacity: 0.85;
-}
-
-
-/* =====================
-   按鈕樣式
-   ===================== */
-.btn {
-  display: inline-block;
-  /* 讓 a 標籤可以設定寬高 */
-
-  border: 1px solid #e6c77a;
-  /* 金色邊框 */
-
-  padding: 10px 22px;
-  /* 按鈕內距 */
-
-  color: #e6c77a;
-  /* 文字顏色 */
-
-  text-decoration: none;
-  /* 移除底線 */
-
-  border-radius: 20px;
-  /* 圓角按鈕 */
-
-  transition: all 0.3s;
-  /* 滑入滑出動畫 */
-}
-
-
-/* 滑鼠移到按鈕時 */
-.btn:hover {
-  background: #e6c77a;
-  /* 背景變金色 */
-
-  color: #05070c;
-  /* 文字變深色，形成對比 */
-}
-
-
-/* =====================
-   頁尾
-   ===================== */
-footer {
-  text-align: center;
-  /* 置中 */
-
-  padding: 40px;
-  /* 留白 */
-
-  color: #777;
-  /* 淡色文字 */
 }
 
 html {
   scroll-behavior: smooth;
 }
 
-/* =====================
-   滾動淡入動畫（搭配 JS）
-   ===================== */
-/* 預設：沒 JS 時，內容是可見的 */
-.fade-in {
-  opacity: 1;
+body {
+  margin: 0;
+
+  background:
+    radial-gradient(
+      circle at 75% 20%,
+      rgba(75, 75, 85, 0.10),
+      transparent 35%
+    ),
+    #151923;
+
+  color: #D8D6D0;
+
+  font-family:
+    "Noto Serif TC",
+    serif;
+
+  line-height: 1.9;
 }
 
-/* 只有在 JS 存在時才啟用動畫 */
-.js .fade-in {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+
+/* ========================================
+   02. 頂部導覽列
+======================================== */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 6%;
+
+  background: rgba(17, 21, 29, 0.96);
+
+  border-bottom: 1px solid rgba(185, 154, 93, 0.25);
+
+  z-index: 100;
 }
 
-.js .fade-in.show {
-  opacity: 1;
-  transform: translateY(0);
+
+/* LOGO */
+
+.site-logo {
+  color: #D1B779;
+
+  text-decoration: none;
+
+  font-size: 20px;
+  letter-spacing: 4px;
+
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1.3;
+}
+
+.site-logo span {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 10px;
+  letter-spacing: 3px;
+
+  color: #85858A;
+}
+
+
+/* 導覽連結 */
+
+.top-nav {
+  display: flex;
+  gap: 30px;
+}
+
+.top-nav a {
+  color: #A9A9AC;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  transition: 0.3s;
+}
+
+.top-nav a:hover,
+.top-nav a.current {
+  color: #D1B779;
+}
+
+
+/* ========================================
+   03. 整體版面
+======================================== */
+
+.archive-layout {
+  display: grid;
+
+  grid-template-columns: 240px minmax(0, 1fr);
+
+  max-width: 1500px;
+
+  margin: 70px auto 0;
+
+  padding: 0 35px;
+
+  gap: 55px;
+}
+
+
+/* ========================================
+   04. 左側目錄
+======================================== */
+
+.sidebar {
+  position: sticky;
+
+  top: 95px;
+
+  height: calc(100vh - 120px);
+
+  min-height: 450px;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 35px 20px 20px;
+
+  border-right: 1px solid rgba(185, 154, 93, 0.25);
+}
+
+
+/* 目錄標題 */
+
+.sidebar-heading {
+  margin-bottom: 35px;
+}
+
+.sidebar-en {
+  font-family: "Cormorant Garamond", serif;
+
+  color: #B99A5D;
+
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.sidebar-heading h2 {
+  color: #D8C69F;
+
+  font-size: 20px;
+
+  font-weight: 500;
+
+  letter-spacing: 4px;
+
+  margin: 8px 0;
+}
+
+.side-line {
+  width: 45px;
+  height: 1px;
+
+  background: #B99A5D;
+
+  margin-top: 15px;
+}
+
+
+/* 目錄按鈕 */
+
+.category-nav {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.category-btn {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 13px 12px;
+
+  background: transparent;
+
+  border: none;
+  border-left: 2px solid transparent;
+
+  color: #999BA2;
+
+  font-family: inherit;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.category-btn:hover {
+  color: #D7BD83;
+
+  background: rgba(185, 154, 93, 0.06);
+}
+
+.category-btn.active {
+  color: #D7BD83;
+
+  border-left-color: #B99A5D;
+
+  background: rgba(185, 154, 93, 0.10);
+}
+
+
+/* 分類編號 */
+
+.category-number {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 15px;
+
+  color: #9C8050;
+
+  letter-spacing: 1px;
+}
+
+.category-name {
+  font-size: 14px;
+
+  letter-spacing: 2px;
+}
+
+
+/* 側邊欄底部 */
+
+.sidebar-footer {
+  margin-top: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(185, 154, 93, 0.20);
+
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 11px;
+
+  letter-spacing: 2px;
+
+  color: #777B83;
+}
+
+
+/* ========================================
+   05. 右側主要內容
+======================================== */
+
+.main-content {
+  min-width: 0;
+
+  max-width: 950px;
+
+  width: 100%;
+
+  padding: 55px 20px 40px;
+}
+
+
+/* ========================================
+   06. 頁面標題
+======================================== */
+
+.archive-header {
+  text-align: center;
+
+  padding: 35px 0 65px;
+}
+
+.archive-subtitle {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 14px;
+
+  color: #B99A5D;
+
+  letter-spacing: 5px;
+
+  margin-bottom: 15px;
+}
+
+.archive-header h1 {
+  color: #E0D0A9;
+
+  font-size: 34px;
+
+  font-weight: 500;
+
+  letter-spacing: 8px;
+
+  margin: 10px 0 15px;
+}
+
+.archive-description {
+  color: #9699A1;
+
+  font-size: 13px;
+
+  letter-spacing: 2px;
+}
+
+
+/* 標題裝飾線 */
+
+.header-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 15px;
+
+  margin-top: 30px;
+
+  color: #B99A5D;
+
+  font-size: 12px;
+}
+
+.header-decoration span {
+  width: 55px;
+  height: 1px;
+
+  background: #8D7347;
+}
+
+
+/* ========================================
+   07. 分類內容切換
+======================================== */
+
+.archive-section {
+  display: none;
+
+  animation: fadeIn 0.45s ease;
+}
+
+.archive-section.active {
+  display: block;
+}
+
+
+/* 淡入動畫 */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ========================================
+   08. 分類標題
+======================================== */
+
+.section-heading {
+  text-align: center;
+
+  margin-bottom: 55px;
+
+  padding-bottom: 25px;
+
+  border-bottom: 1px solid rgba(185, 154, 93, 0.25);
+}
+
+.document-number {
+  font-family: "Cormorant Garamond", serif;
+
+  color: #B99A5D;
+
+  font-size: 13px;
+
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  color: #E0D0A9;
+
+  font-size: 27px;
+
+  font-weight: 500;
+
+  letter-spacing: 5px;
+
+  margin: 12px 0 3px;
+}
+
+.section-heading p {
+  font-family: "Cormorant Garamond", serif;
+
+  color: #858993;
+
+  font-size: 13px;
+
+  letter-spacing: 3px;
+
+  margin: 0;
+}
+
+
+/* ========================================
+   09. 文章內容
+======================================== */
+
+.archive-article {
+  padding: 0 25px;
+}
+
+.archive-article h3 {
+  color: #D0B77D;
+
+  font-size: 18px;
+
+  font-weight: 500;
+
+  letter-spacing: 2px;
+
+  margin: 40px 0 15px;
+
+  padding-left: 15px;
+
+  border-left: 2px solid #A98B55;
+}
+
+.archive-article p {
+  color: #B8B9BD;
+
+  font-size: 14px;
+
+  line-height: 2.3;
+
+  letter-spacing: 0.5px;
+
+  margin: 0 0 25px;
+
+  text-align: justify;
+}
+
+
+/* ========================================
+   10. 備註區塊
+======================================== */
+
+.archive-note {
+  display: flex;
+
+  gap: 12px;
+
+  margin: 55px 25px 0;
+
+  padding: 18px 20px;
+
+  border: 1px solid rgba(185, 154, 93, 0.25);
+
+  background: rgba(185, 154, 93, 0.04);
+}
+
+.note-mark {
+  color: #B99A5D;
+
+  font-size: 18px;
+}
+
+.archive-note p {
+  color: #92949B;
+
+  font-size: 12px;
+
+  margin: 0;
+}
+
+
+/* ========================================
+   11. 名詞搜尋
+======================================== */
+
+.section-intro {
+  color: #A9ABB1;
+
+  font-size: 13px;
+
+  margin-bottom: 30px;
+
+  text-align: center;
+}
+
+
+/* 搜尋框 */
+
+.glossary-search {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  max-width: 500px;
+
+  margin: 0 auto 40px;
+
+  padding: 10px 15px;
+
+  border: 1px solid rgba(185, 154, 93, 0.35);
+
+  background: rgba(10, 14, 21, 0.4);
+}
+
+.glossary-search span {
+  color: #B99A5D;
+
+  font-size: 22px;
+}
+
+.glossary-search input {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #D8D6D0;
+
+  font-family: inherit;
+
+  font-size: 13px;
+}
+
+.glossary-search input::placeholder {
+  color: #777B83;
+}
+
+
+/* ========================================
+   12. 名詞條目
+======================================== */
+
+.glossary-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+.glossary-item {
+  padding: 25px 28px;
+
+  border: 1px solid rgba(185, 154, 93, 0.22);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(39, 44, 54, 0.65),
+      rgba(23, 28, 38, 0.8)
+    );
+
+  transition: 0.3s;
+}
+
+.glossary-item:hover {
+  border-color: rgba(185, 154, 93, 0.5);
+}
+
+
+/* 條目編號 */
+
+.glossary-meta {
+  color: #A98B55;
+
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 10px;
+}
+
+
+/* 名詞名稱 */
+
+.glossary-item h3 {
+  color: #E0D0A9;
+
+  font-size: 21px;
+
+  font-weight: 500;
+
+  letter-spacing: 3px;
+
+  margin: 0 0 12px;
+}
+
+
+/* 名詞簡介 */
+
+.glossary-item > p {
+  color: #B4B5BB;
+
+  font-size: 13px;
+
+  margin: 0 0 20px;
+}
+
+
+/* ========================================
+   13. 名詞詳細內容
+======================================== */
+
+.glossary-item details {
+  border-top: 1px solid rgba(185, 154, 93, 0.20);
+
+  padding-top: 12px;
+}
+
+.glossary-item summary {
+  color: #B99A5D;
+
+  font-size: 12px;
+
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+  list-style: none;
+}
+
+.glossary-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.glossary-item summary::after {
+  content: "+";
+
+  float: right;
+
+  font-size: 16px;
+}
+
+.glossary-item details[open] summary::after {
+  content: "−";
+}
+
+.details-content {
+  padding-top: 15px;
+}
+
+.details-content p {
+  color: #AEB0B7;
+
+  font-size: 13px;
+
+  line-height: 2.2;
+
+  margin: 0;
+}
+
+
+/* 搜尋沒有結果 */
+
+.no-results {
+  display: none;
+
+  text-align: center;
+
+  color: #92949B;
+
+  font-size: 13px;
+
+  padding: 30px 0;
+}
+
+
+/* ========================================
+   14. 返回首頁
+======================================== */
+
+.back-home {
+  display: flex;
+
+  justify-content: center;
+
+  padding: 70px 20px 60px;
+}
+
+.btn {
+  display: inline-block;
+
+  padding: 10px 30px;
+
+  color: #D1B779;
+
+  text-decoration: none;
+
+  border: 1px solid #B99A5D;
+
+  font-size: 13px;
+
+  letter-spacing: 2px;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #B99A5D;
+
+  color: #151923;
+}
+
+
+/* ========================================
+   15. 頁尾
+======================================== */
+
+.archive-footer {
+  text-align: center;
+
+  padding: 25px 0;
+
+  border-top: 1px solid rgba(185, 154, 93, 0.22);
+}
+
+.archive-footer p {
+  font-family: "Cormorant Garamond", serif;
+
+  color: #B99A5D;
+
+  font-size: 13px;
+
+  letter-spacing: 4px;
+
+  margin: 0;
+}
+
+.archive-footer span {
+  display: block;
+
+  color: #777B83;
+
+  font-size: 10px;
+
+  letter-spacing: 3px;
+
+  margin-top: 5px;
+}
+
+
+/* ========================================
+   16. 平板與手機版
+======================================== */
+
+@media (max-width: 900px) {
+
+  .archive-layout {
+    grid-template-columns: 190px minmax(0, 1fr);
+
+    gap: 25px;
+
+    padding: 0 20px;
+  }
+
+  .sidebar {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .main-content {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .topbar {
+    padding: 0 25px;
+  }
+
+  .top-nav {
+    gap: 15px;
+  }
+
+}
+
+
+/* ========================================
+   17. 手機版
+======================================== */
+
+@media (max-width: 650px) {
+
+  /* 導覽列 */
+
+  .topbar {
+    height: auto;
+
+    min-height: 65px;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 10px 15px;
+  }
+
+  .site-logo {
+    font-size: 16px;
+
+    align-items: center;
+  }
+
+  .top-nav {
+    width: 100%;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 8px 18px;
+  }
+
+  .top-nav a {
+    font-size: 11px;
+  }
+
+
+  /* 版面改為單欄 */
+
+  .archive-layout {
+    display: block;
+
+    margin-top: 105px;
+
+    padding: 0 15px;
+  }
+
+
+  /* 側邊目錄改成上方選單 */
+
+  .sidebar {
+    position: sticky;
+
+    top: 105px;
+
+    z-index: 50;
+
+    height: auto;
+
+    min-height: auto;
+
+    display: block;
+
+    padding: 12px 0;
+
+    background: rgba(21, 25, 35, 0.97);
+
+    border-right: none;
+
+    border-bottom: 1px solid rgba(185, 154, 93, 0.3);
+  }
+
+  .sidebar-heading,
+  .sidebar-footer {
+    display: none;
+  }
+
+  .category-nav {
+    flex-direction: row;
+
+    overflow-x: auto;
+
+    gap: 5px;
+
+    scrollbar-width: thin;
+  }
+
+  .category-btn {
+    flex: 0 0 auto;
+
+    width: auto;
+
+    padding: 9px 12px;
+
+    border-left: none;
+
+    border-bottom: 2px solid transparent;
+
+    gap: 7px;
+  }
+
+  .category-btn.active {
+    border-left: none;
+
+    border-bottom-color: #B99A5D;
+  }
+
+  .category-number {
+    font-size: 12px;
+  }
+
+  .category-name {
+    font-size: 12px;
+
+    letter-spacing: 1px;
+  }
+
+
+  /* 主要內容 */
+
+  .main-content {
+    padding: 35px 5px 30px;
+  }
+
+  .archive-header {
+    padding: 25px 0 45px;
+  }
+
+  .archive-header h1 {
+    font-size: 25px;
+
+    letter-spacing: 5px;
+  }
+
+  .archive-description {
+    font-size: 11px;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+  }
+
+  .archive-article {
+    padding: 0 10px;
+  }
+
+  .glossary-item {
+    padding: 20px;
+  }
+
+  .archive-note {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+}
+
+
+/* ========================================
+   18. 小型手機
+======================================== */
+
+@media (max-width: 400px) {
+
+  .archive-layout {
+    padding: 0 10px;
+  }
+
+  .archive-header h1 {
+    font-size: 22px;
+  }
+
+  .category-btn {
+    padding: 8px;
+  }
+
+  .category-number {
+    display: none;
+  }
+
 }
