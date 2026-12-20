@@ -1,0 +1,704 @@
+
+/* ==============================
+   全域設定
+============================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  background: #151923;
+  color: #E5E0D5;
+
+  font-family:
+    "Noto Serif TC",
+    "Microsoft JhengHei",
+    serif;
+}
+
+
+/* ==============================
+   頂部導覽列
+============================== */
+
+.top-nav {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+
+  padding: 20px;
+
+  border-bottom: 1px solid rgba(185, 154, 93, 0.25);
+}
+
+.top-nav a {
+  color: #B9B4A9;
+
+  text-decoration: none;
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+.top-nav a:hover,
+.top-nav a.current {
+  color: #B99A5D;
+}
+
+
+/* ==============================
+   頁面主要容器
+============================== */
+
+.page-container {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+
+/* ==============================
+   頁面標題
+============================== */
+
+.page-header {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.page-subtitle {
+  color: #B99A5D;
+
+  font-size: 11px;
+  letter-spacing: 4px;
+
+  margin-bottom: 15px;
+}
+
+.page-header h1 {
+  color: #E8D9B7;
+
+  font-size: 32px;
+  font-weight: normal;
+
+  letter-spacing: 5px;
+
+  margin: 0 0 20px;
+}
+
+.page-description {
+  color: #96979B;
+
+  font-size: 14px;
+  letter-spacing: 1px;
+
+  line-height: 2;
+}
+
+
+/* ==============================
+   區塊標題
+============================== */
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 15px;
+
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+
+  border-bottom: 1px solid rgba(185, 154, 93, 0.35);
+}
+
+.section-heading h2 {
+  color: #DCC99F;
+
+  font-size: 21px;
+  font-weight: normal;
+
+  letter-spacing: 3px;
+
+  margin: 0;
+}
+
+.section-heading span {
+  color: #777B83;
+
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+
+/* ==============================
+   人物名錄
+============================== */
+
+.character-list {
+  display: grid;
+
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+
+  gap: 30px 20px;
+}
+
+
+/* 人物卡片 */
+
+.character-card {
+  cursor: pointer;
+
+  text-align: center;
+
+  padding: 12px 10px 15px;
+
+  border: 1px solid transparent;
+
+  transition:
+    background 0.3s,
+    border 0.3s,
+    transform 0.3s;
+}
+
+.character-card:hover {
+  background: rgba(185, 154, 93, 0.06);
+
+  border-color: rgba(185, 154, 93, 0.3);
+
+  transform: translateY(-3px);
+}
+
+.character-card.active {
+  background: rgba(185, 154, 93, 0.1);
+
+  border-color: #B99A5D;
+}
+
+
+/* 人物縮圖 */
+
+.character-card img {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 3 / 4;
+
+  object-fit: cover;
+
+  margin-bottom: 12px;
+
+  filter: brightness(0.9);
+
+  transition: filter 0.3s;
+}
+
+.character-card:hover img,
+.character-card.active img {
+  filter: brightness(1);
+}
+
+
+/* 人物名稱 */
+
+.character-name {
+  color: #E4D8BE;
+
+  font-size: 14px;
+  letter-spacing: 1px;
+
+  margin-bottom: 8px;
+}
+
+
+/* 人物分類 */
+
+.character-category {
+  display: inline-block;
+
+  color: #B99A5D;
+
+  font-size: 11px;
+  letter-spacing: 1px;
+
+  padding: 3px 8px;
+
+  border: 1px solid rgba(185, 154, 93, 0.35);
+}
+
+
+/* ==============================
+   詳細資料區塊
+============================== */
+
+.detail-section {
+  display: none;
+
+  margin-top: 60px;
+  padding: 35px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  border: 1px solid rgba(185, 154, 93, 0.35);
+}
+
+.detail-section.active {
+  display: block;
+
+  animation: fadeIn 0.4s ease;
+}
+
+
+/* 展開動畫 */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ==============================
+   詳細資料標題
+============================== */
+
+.detail-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+
+  border-bottom: 1px solid rgba(185, 154, 93, 0.3);
+}
+
+
+/* 詳細資料人物圖片 */
+
+.detail-image {
+  display: block;
+
+  width: 190px;
+  max-width: 35%;
+
+  height: auto;
+
+  object-fit: contain;
+
+  cursor: zoom-in;
+
+  border: 1px solid rgba(185, 154, 93, 0.4);
+
+  transition:
+    transform 0.3s,
+    filter 0.3s;
+}
+
+.detail-image:hover {
+  transform: scale(1.03);
+  filter: brightness(1.1);
+}
+
+
+/* 詳細資料標題文字 */
+
+.detail-title {
+  flex: 1;
+}
+
+.detail-title h2 {
+  color: #E8D9B7;
+
+  font-size: 25px;
+  font-weight: normal;
+
+  letter-spacing: 3px;
+
+  margin: 5px 0 15px;
+}
+
+.detail-title p {
+  color: #A6A5A0;
+
+  font-size: 13px;
+  line-height: 2;
+}
+
+
+/* ==============================
+   詳細資料內容
+============================== */
+
+.detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 30px;
+}
+
+
+/* 單一資料區塊 */
+
+.detail-block {
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  border-left: 2px solid #8E7548;
+}
+
+.detail-block h3 {
+  color: #DCC99F;
+
+  font-size: 16px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+
+  margin: 0 0 15px;
+}
+
+.detail-block p {
+  color: #B6B3AC;
+
+  font-size: 13px;
+  line-height: 2;
+
+  margin: 0;
+}
+
+
+/* 雙方視角 */
+
+.relation-view {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.relation-item {
+  padding: 15px;
+
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.relation-item h4 {
+  color: #B99A5D;
+
+  font-size: 13px;
+  font-weight: normal;
+
+  margin: 0 0 8px;
+}
+
+.relation-item p {
+  margin: 0;
+}
+
+
+/* ==============================
+   重要事件
+============================== */
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.event-item {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+
+  gap: 15px;
+
+  padding-bottom: 15px;
+
+  border-bottom: 1px solid rgba(185, 154, 93, 0.15);
+}
+
+.event-date {
+  color: #B99A5D;
+
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.event-description {
+  color: #B6B3AC;
+
+  font-size: 13px;
+  line-height: 2;
+}
+
+
+/* ==============================
+   現階段關係
+============================== */
+
+.current-relation {
+  grid-column: 1 / -1;
+
+  padding: 22px;
+
+  border: 1px solid rgba(185, 154, 93, 0.3);
+
+  background: rgba(185, 154, 93, 0.04);
+}
+
+.current-relation h3 {
+  color: #DCC99F;
+
+  font-weight: normal;
+  font-size: 16px;
+
+  margin: 0 0 12px;
+}
+
+
+/* ==============================
+   返回首頁
+============================== */
+
+.back-area {
+  text-align: center;
+  margin-top: 70px;
+}
+
+.back-btn {
+  display: inline-block;
+
+  padding: 12px 35px;
+
+  color: #B99A5D;
+
+  font-size: 13px;
+  letter-spacing: 2px;
+
+  text-decoration: none;
+
+  border: 1px solid rgba(185, 154, 93, 0.5);
+
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  color: #151923;
+  background: #B99A5D;
+}
+
+
+/* ==============================
+   Lightbox 大圖視窗
+============================== */
+
+.lightbox {
+  display: none;
+
+  position: fixed;
+  inset: 0;
+
+  z-index: 9999;
+
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+
+  background: rgba(0, 0, 0, 0.94);
+
+  cursor: zoom-out;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+
+/* Lightbox 圖片 */
+
+.lightbox img {
+  display: block;
+
+  max-width: 90vw;
+  max-height: 90vh;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+
+  cursor: default;
+
+  animation: zoomIn 0.25s ease;
+}
+
+
+/* 大圖出現動畫 */
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* Lightbox 關閉按鈕 */
+
+.lightbox-close {
+  position: absolute;
+
+  top: 15px;
+  right: 30px;
+
+  padding: 0;
+
+  color: #FFFFFF;
+
+  background: transparent;
+  border: none;
+
+  font-size: 42px;
+  font-weight: normal;
+
+  cursor: pointer;
+
+  transition: color 0.3s;
+}
+
+.lightbox-close:hover {
+  color: #B99A5D;
+}
+
+
+/* ==============================
+   平板版
+============================== */
+
+@media (max-width: 900px) {
+
+  .character-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .detail-section {
+    padding: 25px;
+  }
+
+}
+
+
+/* ==============================
+   手機版
+============================== */
+
+@media (max-width: 600px) {
+
+  .top-nav {
+    gap: 15px;
+    padding: 15px 8px;
+  }
+
+  .top-nav a {
+    font-size: 11px;
+  }
+
+  .page-container {
+    width: 92%;
+    padding: 40px 0;
+  }
+
+  .page-header h1 {
+    font-size: 25px;
+  }
+
+  .character-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px 10px;
+  }
+
+  .character-card {
+    padding: 8px 5px 10px;
+  }
+
+  .character-name {
+    font-size: 12px;
+  }
+
+  .character-category {
+    font-size: 10px;
+  }
+
+  .detail-section {
+    padding: 18px;
+    margin-top: 40px;
+  }
+
+  .detail-header {
+    gap: 15px;
+  }
+
+  .detail-image {
+    width: 115px;
+    max-width: 40%;
+  }
+
+  .detail-title h2 {
+    font-size: 19px;
+  }
+
+  .detail-title p {
+    font-size: 12px;
+  }
+
+  .detail-content {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .current-relation {
+    grid-column: auto;
+  }
+
+  .event-item {
+    grid-template-columns: 75px 1fr;
+    gap: 10px;
+  }
+
+  .lightbox {
+    padding: 15px;
+  }
+
+  .lightbox img {
+    max-width: 95vw;
+    max-height: 85vh;
+  }
+
+  .lightbox-close {
+    top: 10px;
+    right: 18px;
+  }
+
+}
