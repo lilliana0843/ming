@@ -1,30 +1,526 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>早見明里｜觀月城</title>
+
+  <title>世界觀檔案室｜觀月城</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
   <link rel="stylesheet" href="world.css">
 </head>
+
 <body>
 
-<section class="character">
-  <img src="images/akari.jpg" alt="早見明里">
-  <h1>早見 明里</h1>
-  <p class="subtitle">觀月城的審神者</p>
+  <!-- =========================
+       頂部導覽列
+  ========================== -->
+  <header class="topbar">
 
-  <p class="desc">
-    並非出身世家，也未曾被期待成為英雄。  
-    她只是站在月下，選擇觀看。
-  </p>
+    <a href="../index.html" class="site-logo">
+      觀月城
+      <span>MOONCASTLE</span>
+    </a>
 
-  <p class="desc">
-    初始刀：加州清光<br>
-    近侍：獅子王
-  </p>
+    <nav class="top-nav">
+      <a href="../index.html">首頁</a>
+      <a href="../world/world.html" class="current">世界觀</a>
+      <a href="../timeline/timeline.html">歷史時間線</a>
+      <a href="../touken/touken.html">刀劍男士</a>
+      <a href="../akari/akari.html">審神者</a>
+    </nav>
 
-  <a href="index.html" class="btn">返回觀月城</a>
-</section>
+  </header>
+
+
+  <!-- =========================
+       整體頁面
+  ========================== -->
+  <div class="archive-layout">
+
+
+    <!-- =========================
+         左側分類目錄
+    ========================== -->
+    <aside class="sidebar">
+
+      <div class="sidebar-heading">
+        <span class="sidebar-en">ARCHIVE INDEX</span>
+        <h2>檔案目錄</h2>
+        <div class="side-line"></div>
+      </div>
+
+
+      <nav class="category-nav">
+
+        <button class="category-btn active"
+                data-target="overview">
+
+          <span class="category-number">01</span>
+          <span class="category-name">世界概述</span>
+
+        </button>
+
+
+        <button class="category-btn"
+                data-target="glossary">
+
+          <span class="category-number">02</span>
+          <span class="category-name">名詞解釋</span>
+
+        </button>
+
+
+        <button class="category-btn"
+                data-target="system">
+
+          <span class="category-number">03</span>
+          <span class="category-name">世界制度</span>
+
+        </button>
+
+
+        <button class="category-btn"
+                data-target="geography">
+
+          <span class="category-number">04</span>
+          <span class="category-name">地理與區域</span>
+
+        </button>
+
+
+        <button class="category-btn"
+                data-target="special">
+
+          <span class="category-number">05</span>
+          <span class="category-name">特殊設定</span>
+
+        </button>
+
+      </nav>
+
+
+      <div class="sidebar-footer">
+        <span>MOONCASTLE</span>
+        <span>ARCHIVE RECORDS</span>
+      </div>
+
+    </aside>
+
+
+    <!-- =========================
+         右側主要內容
+    ========================== -->
+    <main class="main-content">
+
+
+      <!-- 頁面標題 -->
+      <header class="archive-header">
+
+        <p class="archive-subtitle">
+          THE RECORDS OF THIS WORLD
+        </p>
+
+        <h1>世界觀檔案室</h1>
+
+        <p class="archive-description">
+          關於此世、歷史與萬物運行的紀錄。
+        </p>
+
+        <div class="header-decoration">
+          <span></span>
+          ✦
+          <span></span>
+        </div>
+
+      </header>
+
+
+
+      <!-- =========================
+           01 世界概述
+      ========================== -->
+      <section class="archive-section active"
+               id="overview">
+
+        <div class="section-heading">
+
+          <span class="document-number">
+            DOCUMENT NO. 001
+          </span>
+
+          <h2>世界概述</h2>
+
+          <p>
+            WORLD OVERVIEW
+          </p>
+
+        </div>
+
+
+        <article class="archive-article">
+
+          <h3>一、世界的起源</h3>
+
+          <p>
+            在這裡填寫世界形成的背景、起源與最初的歷史。
+            可以描述世界最初的樣貌，以及促成現今世界形成的事件。
+          </p>
+
+
+          <h3>二、世界的構成</h3>
+
+          <p>
+            在這裡介紹世界的基本架構，例如現世、歷史、
+            不同時空或其他特殊存在的領域。
+          </p>
+
+
+          <h3>三、世界的運作</h3>
+
+          <p>
+            在這裡說明世界運作的基本規則，以及影響世界
+            發展的重要因素。
+          </p>
+
+        </article>
+
+
+        <div class="archive-note">
+          <span class="note-mark">※</span>
+          <p>
+            本頁內容為世界觀總覽，詳細資料請參閱各分類檔案。
+          </p>
+        </div>
+
+      </section>
+
+
+
+      <!-- =========================
+           02 名詞解釋
+      ========================== -->
+      <section class="archive-section"
+               id="glossary">
+
+        <div class="section-heading">
+
+          <span class="document-number">
+            DOCUMENT NO. 002
+          </span>
+
+          <h2>名詞解釋</h2>
+
+          <p>
+            GLOSSARY
+          </p>
+
+        </div>
+
+
+        <p class="section-intro">
+          收錄世界觀中出現的專有名詞、特殊用語與相關定義。
+        </p>
+
+
+        <!-- 名詞搜尋 -->
+        <div class="glossary-search">
+
+          <span>⌕</span>
+
+          <input
+            type="text"
+            id="glossarySearch"
+            placeholder="搜尋名詞或相關內容……"
+            autocomplete="off"
+          >
+
+        </div>
+
+
+        <!-- 名詞條目 -->
+        <div class="glossary-list">
+
+
+          <article class="glossary-item">
+
+            <div class="glossary-meta">
+              TERM-001 ／ 身分・職責
+            </div>
+
+            <h3>審神者</h3>
+
+            <p>
+              在此填寫審神者的基本定義、身分與職責。
+            </p>
+
+            <details>
+              <summary>閱讀完整紀錄</summary>
+
+              <div class="details-content">
+                <p>
+                  在這裡補充審神者的詳細設定，例如成為審神者的條件、
+                  相關職責、權限，以及與其他組織之間的關係。
+                </p>
+              </div>
+
+            </details>
+
+          </article>
+
+
+
+          <article class="glossary-item">
+
+            <div class="glossary-meta">
+              TERM-002 ／ 場所・設施
+            </div>
+
+            <h3>本丸</h3>
+
+            <p>
+              在此填寫本丸的基本概念與存在方式。
+            </p>
+
+            <details>
+              <summary>閱讀完整紀錄</summary>
+
+              <div class="details-content">
+                <p>
+                  在這裡補充本丸的構成、內部空間、運作方式，
+                  以及本丸與審神者之間的關係。
+                </p>
+              </div>
+
+            </details>
+
+          </article>
+
+
+
+          <article class="glossary-item">
+
+            <div class="glossary-meta">
+              TERM-003 ／ 組織・制度
+            </div>
+
+            <h3>時之政府</h3>
+
+            <p>
+              在此填寫時之政府的基本定義與組織性質。
+            </p>
+
+            <details>
+              <summary>閱讀完整紀錄</summary>
+
+              <div class="details-content">
+                <p>
+                  在這裡補充組織成立背景、管理制度、
+                  職位架構與相關權限。
+                </p>
+              </div>
+
+            </details>
+
+          </article>
+
+
+          <p class="no-results">
+            沒有找到符合條件的名詞。
+          </p>
+
+        </div>
+
+      </section>
+
+
+
+      <!-- =========================
+           03 世界制度
+      ========================== -->
+      <section class="archive-section"
+               id="system">
+
+        <div class="section-heading">
+
+          <span class="document-number">
+            DOCUMENT NO. 003
+          </span>
+
+          <h2>世界制度</h2>
+
+          <p>
+            WORLD SYSTEM
+          </p>
+
+        </div>
+
+
+        <article class="archive-article">
+
+          <h3>一、組織架構</h3>
+
+          <p>
+            在這裡介紹世界中的主要組織，以及各組織之間的關係。
+          </p>
+
+
+          <h3>二、職位與階級</h3>
+
+          <p>
+            在這裡說明不同職位的權限、責任與階級制度。
+          </p>
+
+
+          <h3>三、世界規則</h3>
+
+          <p>
+            在這裡介紹世界中必須遵守的規則，以及違反規則
+            可能造成的影響。
+          </p>
+
+        </article>
+
+      </section>
+
+
+
+      <!-- =========================
+           04 地理與區域
+      ========================== -->
+      <section class="archive-section"
+               id="geography">
+
+        <div class="section-heading">
+
+          <span class="document-number">
+            DOCUMENT NO. 004
+          </span>
+
+          <h2>地理與區域</h2>
+
+          <p>
+            GEOGRAPHY & REGIONS
+          </p>
+
+        </div>
+
+
+        <article class="archive-article">
+
+          <h3>一、世界區域</h3>
+
+          <p>
+            在這裡介紹世界中的主要區域、地理環境與分布。
+          </p>
+
+
+          <h3>二、重要場所</h3>
+
+          <p>
+            在這裡介紹重要的地點、建築與特殊空間。
+          </p>
+
+
+          <h3>三、勢力分布</h3>
+
+          <p>
+            在這裡介紹不同勢力的活動範圍與相互關係。
+          </p>
+
+        </article>
+
+      </section>
+
+
+
+      <!-- =========================
+           05 特殊設定
+      ========================== -->
+      <section class="archive-section"
+               id="special">
+
+        <div class="section-heading">
+
+          <span class="document-number">
+            DOCUMENT NO. 005
+          </span>
+
+          <h2>特殊設定</h2>
+
+          <p>
+            SPECIAL RECORDS
+          </p>
+
+        </div>
+
+
+        <article class="archive-article">
+
+          <h3>一、特殊現象</h3>
+
+          <p>
+            在這裡記載世界中不尋常的現象與其發生條件。
+          </p>
+
+
+          <h3>二、特殊能力</h3>
+
+          <p>
+            在這裡介紹世界中存在的特殊能力、限制與使用方式。
+          </p>
+
+
+          <h3>三、未公開紀錄</h3>
+
+          <p>
+            在這裡放置尚未公開或具有特殊意義的世界觀設定。
+          </p>
+
+        </article>
+
+      </section>
+
+
+
+      <!-- =========================
+           返回首頁
+      ========================== -->
+      <div class="back-home">
+
+        <a href="../index.html" class="btn">
+          返回首頁
+        </a>
+
+      </div>
+
+
+      <!-- 頁尾 -->
+      <footer class="archive-footer">
+
+        <p>MOONCASTLE ARCHIVE</p>
+
+        <span>
+          END OF RECORD
+        </span>
+
+      </footer>
+
+
+    </main>
+
+  </div>
+
+
+  <!-- JavaScript -->
+  <script src="world.js"></script>
 
 </body>
 </html>
